@@ -1,8 +1,3 @@
-
--- Banco
-CREATE DATABASE IF NOT EXISTS streaming_app;
-USE streaming_app;
-
 -- 1) Planos (tabela de domínio)
 CREATE TABLE planos (
   id_plano   INT AUTO_INCREMENT PRIMARY KEY,
